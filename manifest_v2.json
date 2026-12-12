@@ -2,10 +2,10 @@
   "item": {
     "id": "979837369080",
     "restype": "watchface",
-    "name": "神的表盘",
-    "description": "一款数据多功能表盘，共有12种配色",
+    "name": "图文表盘",
+    "description": "一款数据多功能表盘，共有12种配色，\n规则说明：长按进入编辑界面，可自定义配色\n跳转功能：天气、日历、设置、活力指标、心率、压力",
     "preview": [
-      "media/容器 119.png",
+      "media/容器 129.webp",
       "media/容器 123.png",
       "media/容器 127.png",
       "media/容器 30.png"
