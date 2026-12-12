@@ -1,0 +1,39 @@
+{
+  "item": {
+    "id": "979837369080",
+    "restype": "watchface",
+    "name": "神的表盘",
+    "description": "一款数据多功能表盘，共有12种配色",
+    "preview": [
+      "media/容器 119.png",
+      "media/容器 123.png",
+      "media/容器 127.png",
+      "media/容器 30.png"
+    ],
+    "icon": "media/分组 41.png",
+    "cover": "media/容器 128.png",
+    "author": [
+      {
+        "name": "lite",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "交流群",
+      "url": "https://qm.qq.com/q/jQdfXT4cpi",
+      "icon": "chats-circle"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
